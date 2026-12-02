@@ -21,8 +21,8 @@ Chess Quest 3D helps kids aged 5 to 12 and learners of any age get better at che
 - **Puzzle Rush:** A 3-minute puzzle sprint where players solve as many puzzles as they can and chase their best score.
 - **Play against friendly bots, offline:** Four character bots (Pawn Puppy, Knight Owl, Rook Bear, and Grandmaster Dragon) powered by a real chess engine running right on the device.
 - **Teaching Coach:** Highlights threatened pieces, warns when a move hangs a piece or drops material, shows an advantage bar, and offers an easy take-back.
-- **3D boards and collectible piece sets:** Rotate the 3D board and earn coins from puzzles to unlock board themes and piece sets (Classic, Ancient Army, Romans vs Barbarians). No purchases. You earn every piece.
-- **Battle animations on captures:** Playful capture animations that bring piece clashes to life (adjustable or turnable off in Settings).
+- **3D boards and collectible piece sets:** Rotate the 3D board and earn coins from puzzles to collect board themes and piece sets (Classic, Ancient Army, Romans vs Barbarians). No purchases. You earn every piece.
+- **Battle animations on captures:** Short capture animations that bring piece clashes to life (adjustable to Full, Quick, or Off in Settings).
 
 ## Made for families
 
@@ -35,15 +35,15 @@ Chess Quest 3D helps kids aged 5 to 12 and learners of any age get better at che
 
 ### What ages is Chess Quest 3D for?
 
-Chess Quest 3D is designed for kids aged 5 to 12, as well as older kids and adults who want to sharpen their tactics at their own pace.
+Chess Quest 3D is built for kids aged 5 to 12, and works well for older kids and adults who want to sharpen tactics or play against offline bots.
 
 ### Does it work offline?
 
-Yes. Puzzles, bots, the 3D board, and all unlocked piece sets work offline without Wi-Fi or mobile data.
+Yes. All 103 quest levels, Daily Puzzle, Puzzle Rush, the 4 bots, and your earned piece sets work without Wi-Fi or mobile data. Your game progress stays on your device.
 
 ### How much does it cost? Are there ads or in-app purchases?
 
-Chess Quest 3D is free on Google Play with no ads and no real-money purchases. You earn every piece set and board theme by solving puzzles.
+Chess Quest 3D is free on Google Play with no ads and no real-money purchases. You earn every board theme and piece set with coins from solving puzzles.
 
 ### What data does the app collect?
 

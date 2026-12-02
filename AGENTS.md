@@ -10,7 +10,7 @@ This repository is the public Chess Quest 3D marketing site for `chessquest.anvi
 - `css/site.css` contains the responsive Midnight Indigo / Cream / Sunburst design system.
 - `js/site.js` owns the mobile navigation toggle, tablet screenshot viewer, hero video toggle, and footer year.
 - `assets/fonts/` contains self-hosted Fredoka and Nunito WOFF2 fonts with their OFL license files.
-- `assets/images/`, `assets/screenshots/`, and `assets/videos/` contain the app icon, Google Play icon, OG image, optimized WebP + PNG screenshots, and hero video.
+- `assets/images/`, `assets/screenshots/`, and `assets/videos/` contain the app icon (`app-icon.svg` and `app-icon.png`), Google Play icon, OG image (`og-image.png`), piece-set renders, optimized WebP + PNG tablet-landscape screenshots, and the muted looping hero video (`hero-board.mp4`).
 - `llms.txt` contains the public AI-readable site guide.
 
 ## Local development
@@ -43,6 +43,7 @@ Also verify in headless Chromium:
 
 - Sell what the player gets, never how the app was made. Do not mention `procedural`, `Blender`, `three.js`, or `Stockfish` in marketing copy (`index.html`, `llms.txt`). Stockfish belongs only on `/oss/`.
 - Keep the CTA wording as `Get Chess Quest 3D on Google Play` and link to `https://play.google.com/store/apps/details?id=studio.anvik.chessquest`.
+- Never claim "can't go online", "no internet permission", or "100% offline data". The game works offline (engine, puzzles, and progress stay on the device), while kid-safe Firebase Analytics and Crashlytics can be turned off in Settings ("Share anonymous usage data").
 - Never claim features that do not exist, or unverified ratings, download counts, awards, or "teacher approved".
 - Do not add accounts, ads, tracking scripts, or third-party font/CDN requests.
 
