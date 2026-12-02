@@ -12,7 +12,7 @@
 
 ## What Chess Quest 3D is
 
-Chess Quest 3D helps kids aged 5 to 12 and learners of any age get better at chess through bite-size puzzles, a guided quest map, and friendly bot matches on an interactive 3D board. Everything works offline, with no ads, no accounts, and no in-app purchases.
+Chess Quest 3D helps learners aged 5 and up (and curious adults) get better at chess through bite-size puzzles, a guided quest map, and friendly bot matches on an interactive 3D board. Everything works offline, with no ads, no accounts, and no chat.
 
 ## Key features
 
@@ -21,13 +21,13 @@ Chess Quest 3D helps kids aged 5 to 12 and learners of any age get better at che
 - **Puzzle Rush:** A 3-minute puzzle sprint where players solve as many puzzles as they can and chase their best score.
 - **Play against friendly bots, offline:** Four character bots (Pawn Puppy, Knight Owl, Rook Bear, and Grandmaster Dragon) powered by a real chess engine running right on the device.
 - **Teaching Coach:** Highlights threatened pieces, warns when a move hangs a piece or drops material, shows an advantage bar, and offers an easy take-back.
-- **3D boards and collectible piece sets:** Rotate the 3D board and earn coins from puzzles to collect board themes and piece sets (Classic, Ancient Army, Romans vs Barbarians). No purchases. You earn every piece.
+- **3D boards and collectible piece sets:** Rotate the 3D board and earn coins by solving puzzles to collect board themes and piece sets (Classic, Ancient Army, Romans vs Barbarians).
 - **Battle animations on captures:** Short capture animations that bring piece clashes to life (adjustable to Full, Quick, or Off in Settings).
 
 ## Made for families
 
 - Free on Google Play for Android phones and tablets (best on tablets in landscape).
-- No ads, no real-money purchases, no accounts, and no chat with strangers.
+- No ads, no accounts, and no chat with strangers.
 - Game progress stays on the device.
 - Collects only anonymous usage stats and crash reports (via Firebase Analytics and Crashlytics) to keep the app stable, and both can be turned off in Settings using "Share anonymous usage data".
 
@@ -35,15 +35,15 @@ Chess Quest 3D helps kids aged 5 to 12 and learners of any age get better at che
 
 ### What ages is Chess Quest 3D for?
 
-Chess Quest 3D is built for kids aged 5 to 12, and works well for older kids and adults who want to sharpen tactics or play against offline bots.
+Chess Quest 3D is built for learners aged 5 and up, covering young beginners (5 and under, 6–8, and 9–12) as well as teens (13+) and adults who want to sharpen tactics or play against offline bots.
 
 ### Does it work offline?
 
 Yes. All 103 quest levels, Daily Puzzle, Puzzle Rush, the 4 bots, and your earned piece sets work without Wi-Fi or mobile data. Your game progress stays on your device.
 
-### How much does it cost? Are there ads or in-app purchases?
+### Are there ads or accounts, and how do players unlock 3D sets?
 
-Chess Quest 3D is free on Google Play with no ads and no real-money purchases. You earn every board theme and piece set with coins from solving puzzles.
+Chess Quest 3D is free on Google Play with no ads, no accounts, and no chat. Players earn coins by solving puzzles to collect new board themes and 3D piece sets.
 
 ### What data does the app collect?
 
