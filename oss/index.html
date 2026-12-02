@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14122b">
+  <meta name="author" content="Anvik Studio">
+  <meta name="description" content="Open-source software notices, third-party attributions, and GPLv3 Stockfish 11 corresponding source code for Chess Quest 3D.">
+  <meta name="robots" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Chess Quest 3D">
+  <meta property="og:title" content="Open-Source Notices &amp; Stockfish 11 Source: Chess Quest 3D">
+  <meta property="og:description" content="GPLv3 source offer for Stockfish 11 and third-party notices for Chess Quest 3D.">
+  <meta property="og:image" content="https://chessquest.anvik.studio/assets/images/og-image.png">
+  <meta property="og:url" content="https://chessquest.anvik.studio/oss/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://chessquest.anvik.studio/oss/">
+  <title>Open-Source Notices: Chess Quest 3D</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/app-icon.svg">
+  <link rel="icon" type="image/png" href="../assets/images/app-icon.png">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../" aria-label="Chess Quest 3D home">
+        <img class="brand-icon" src="../assets/images/app-icon.svg" alt="" width="40" height="40">
+        <span>Chess Quest 3D</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" data-nav aria-label="Primary navigation">
+        <a href="../#families">For families</a>
+        <a href="../#features">Features</a>
+        <a href="../#screenshots">Screenshots</a>
+        <a href="../privacy_policy.html">Privacy Policy</a>
+        <a href="./" aria-current="page">OSS Notices</a>
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=studio.anvik.chessquest" target="_blank" rel="noopener noreferrer">
+          <img class="google-play-icon" src="../assets/images/google-play-icon.png" alt="" width="20" height="20">
+          <span>Get Chess Quest 3D on Google Play</span>
+        </a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="doc-shell">
+    <header class="doc-header">
+      <p class="pill-tag">Open-source compliance and attributions</p>
+      <h1>Open-Source Notices</h1>
+      <p class="doc-meta">Chess Quest 3D (<code>studio.anvik.chessquest</code>) · Anvik Studio</p>
+    </header>
+
+    <div class="doc-summary">
+      <strong>GPLv3 Written Offer for Stockfish 11:</strong> Chess Quest 3D includes <strong>Stockfish 11</strong> (licensed under the GNU General Public License v3.0), unmodified from upstream tag <code>sf_11</code>, compiled as a native UCI executable and launched as a separate engine process. In accordance with GPLv3, the complete corresponding source code and build configuration for the Stockfish binary shipped in Chess Quest 3D are provided directly below.
+    </div>
+
+    <article class="doc-body">
+      <section>
+        <h2>Stockfish 11 (GPLv3) Source Code</h2>
+        <p>
+          Stockfish is Copyright &copy; 2004-2020 The Stockfish developers (Tord Romstad, Marco Costalba, Joona Kiiski, Gary Linscott, and contributors). It is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+        </p>
+        <p>
+          You can download the complete corresponding source archive, browse the vendored files directly, or inspect the upstream release tag:
+        </p>
+        <div class="oss-actions">
+          <a class="btn-primary" href="stockfish-11.tar.gz" download>Download stockfish-11.tar.gz</a>
+          <a class="btn-secondary" href="stockfish-11/CMakeLists.txt">View CMakeLists.txt</a>
+          <a class="btn-secondary" href="stockfish-11/Copying.txt">Read GPLv3 License</a>
+          <a class="btn-secondary" href="stockfish-11/AUTHORS">View AUTHORS</a>
+        </div>
+        <ul>
+          <li><strong>Vendored source directory:</strong> <code>oss/stockfish-11/</code> (<a href="stockfish-11/src/main.cpp">src/main.cpp</a>, <a href="stockfish-11/CMakeLists.txt">CMakeLists.txt</a>, <a href="stockfish-11/Copying.txt">Copying.txt</a>, <a href="stockfish-11/AUTHORS">AUTHORS</a>)</li>
+          <li><strong>Archive download:</strong> <a href="stockfish-11.tar.gz" download>oss/stockfish-11.tar.gz</a></li>
+          <li><strong>Upstream tag:</strong> <a href="https://github.com/official-stockfish/Stockfish/tree/sf_11" target="_blank" rel="noopener noreferrer">github.com/official-stockfish/Stockfish/tree/sf_11</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Third-Party Datasets, Libraries, and Fonts</h2>
+        <div class="notice-grid">
+          <div class="notice-card">
+            <h3>Lichess Open Puzzle Database</h3>
+            <p><strong>License:</strong> Creative Commons CC0 1.0 Universal (Public Domain Dedication)</p>
+            <p>Curated tactical puzzles used in Quest, Daily Puzzle, and Puzzle Rush modes.</p>
+            <p><a href="https://database.lichess.org/#puzzles" target="_blank" rel="noopener noreferrer">database.lichess.org/#puzzles</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener noreferrer">CC0 1.0 License</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>chesslib (v1.3.7)</h3>
+            <p><strong>License:</strong> Apache License 2.0 · Copyright 2014-2023 Ben-Hur Langoni Junior</p>
+            <p>Used for move validation, FEN parsing, SAN generation, and checkmate detection.</p>
+            <p><a href="https://github.com/bhlangonijr/chesslib" target="_blank" rel="noopener noreferrer">github.com/bhlangonijr/chesslib</a> · <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer">Apache-2.0</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>Fredoka &amp; Nunito Fonts</h3>
+            <p><strong>License:</strong> SIL Open Font License 1.1 (OFL-1.1)</p>
+            <p>Fredoka (Copyright 2016 The Fredoka Project Authors) and Nunito (Copyright 2014 The Nunito Project Authors) are bundled in the app and self-hosted on this website.</p>
+            <p><a href="../assets/fonts/fredoka_OFL.txt">Fredoka OFL-1.1</a> · <a href="../assets/fonts/nunito_OFL.txt">Nunito OFL-1.1</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>three.js (v0.187.0)</h3>
+            <p><strong>License:</strong> MIT License · Copyright &copy; 2010-2026 three.js authors</p>
+            <p>3D scene rendering for the interactive board and piece sets.</p>
+            <p><a href="https://github.com/mrdoob/three.js" target="_blank" rel="noopener noreferrer">github.com/mrdoob/three.js</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>chess.js (v1.4.0)</h3>
+            <p><strong>License:</strong> BSD-2-Clause License · Copyright &copy; 2025 Jeff Hlywa</p>
+            <p>Board state and move handling in the 3D board view.</p>
+            <p><a href="https://github.com/jhlywa/chess.js" target="_blank" rel="noopener noreferrer">github.com/jhlywa/chess.js</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>React &amp; React DOM (v19.3.1)</h3>
+            <p><strong>License:</strong> MIT License · Copyright &copy; Meta Platforms, Inc. and affiliates</p>
+            <p>UI layer inside the embedded 3D board view.</p>
+            <p><a href="https://github.com/facebook/react" target="_blank" rel="noopener noreferrer">github.com/facebook/react</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>Firebase Android SDKs (Analytics &amp; Crashlytics, BoM v34.0.0)</h3>
+            <p><strong>License:</strong> Apache License 2.0 (open-source SDK components) &amp; Google APIs Terms of Service</p>
+            <p>Optional anonymous usage analytics and crash diagnostics, toggleable in Settings.</p>
+            <p><a href="https://github.com/firebase/firebase-android-sdk" target="_blank" rel="noopener noreferrer">github.com/firebase/firebase-android-sdk</a></p>
+          </div>
+
+          <div class="notice-card">
+            <h3>AndroidX, Jetpack Compose &amp; Kotlinx Serialization</h3>
+            <p><strong>License:</strong> Apache License 2.0 · Copyright Google LLC &amp; JetBrains s.r.o.</p>
+            <p>Android Jetpack Compose UI, Navigation, DataStore, WebKit, and JSON serialization libraries.</p>
+            <p><a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" rel="noopener noreferrer">Apache-2.0 License</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Questions or source requests</h2>
+        <p>
+          If you have any questions about open-source licensing or need assistance with the Stockfish 11 corresponding source code, contact <a href="mailto:support@anvik.studio">support@anvik.studio</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-top">
+        <a class="brand" href="../" aria-label="Chess Quest 3D home">
+          <img class="brand-icon" src="../assets/images/app-icon.svg" alt="" width="40" height="40">
+          <span>Chess Quest 3D</span>
+        </a>
+
+        <div class="footer-links">
+          <a href="../">Home</a>
+          <a href="../privacy_policy.html">Privacy Policy</a>
+          <a href="./">Open-Source Notices</a>
+          <a href="mailto:support@anvik.studio">support@anvik.studio</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span data-year>2026</span> Anvik Studio</span>
+        <span>Anvik Studio Open-Source Notices</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/site.js" defer></script>
+</body>
+</html>
