@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs>
+    <clipPath id="icon-mask">
+      <rect x="0" y="0" width="108" height="108" rx="24" ry="24" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#icon-mask)">
+    <rect x="0" y="0" width="108" height="108" fill="#151310" />
+    <circle cx="54" cy="54" r="44" fill="#241e17" />
+    <circle cx="54" cy="54" r="42" fill="none" stroke="#e4b04a" stroke-width="1.5" stroke-opacity="0.4" />
+    <circle cx="54" cy="54" r="38" fill="none" stroke="#f2b84b" stroke-width="0.8" stroke-opacity="0.25" />
+
+    <path fill="#c89228" d="M32,77h44v7h-44z" />
+    <path fill="#e4b04a" d="M34,74h40v4h-40z" />
+    <path fill="#f7d478" d="M37,71h34v4h-34z" />
+
+    <path fill="#e4b04a" d="M40,71 C40,65 43,58 46,54 C41,52 35,46 36,37 C37,28 45,24 53,24 C57,24 61,26 63,29 C65,26 68,25 71,26 C73,27 74,30 73,33 C77,35 78,39 76,43 C79,47 77,53 73,56 C71,61 69,66 69,71 Z" />
+    <path fill="#c89228" d="M63,29 C66,32 67,37 66,41 C69,44 69,49 67,54 C69,59 69,65 68,71 L71,71 C72,65 72,58 70,53 C73,49 74,44 71,39 C73,35 73,30 71,26 C68,25 65,26 63,29 Z" />
+    <path fill="#ffd97d" d="M53,25 C46,25 40,29 39,36 C38,42 43,47 47,49 C47,53 45,61 41,71 L63,71 C65,65 64,57 60,51 C55,44 57,36 57,31 C57,27 55,25 53,25 Z" />
+
+    <circle cx="48" cy="37" r="4.5" fill="#fffdf5" />
+    <circle cx="49" cy="37" r="2.8" fill="#241e17" />
+    <circle cx="48" cy="35.5" r="1.2" fill="#ffffff" />
+
+    <path fill="#fffdf5" d="M55,21 C54,23 55,27 57,28 C58,26 59,23 57,21 C56,20 55,20 55,21 Z" />
+    <path fill="#c89228" d="M56,22 C55.5,23.5 56,26 57,27 C57.5,25.5 58,23.5 57,22 Z" />
+
+    <path fill="none" stroke="#986815" stroke-width="1.2" stroke-linecap="round" d="M40,43 C42,45 44,45 45,43" />
+    <circle cx="39" cy="39.5" r="1" fill="#986815" />
+
+    <path fill="#fffdf5" d="M53,57 L54.2,60.2 L57.5,60.5 L55,62.6 L55.8,65.8 L53,64 L50.2,65.8 L51,62.6 L48.5,60.5 L51.8,60.2 Z" />
+  </g>
+</svg>
